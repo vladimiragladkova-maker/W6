@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+int main() {
+	setlocale(0, "");
+	int number;
+	int summ = 0;
+	int kol_vo = 0;
+	cout << "Введите число: ";
+	cin >> number;
+	while (number != 0)
+	{
+		kol_vo = kol_vo + 1;
+		summ = summ + number;
+		cout << "Введите число: ";
+		cin >> number;
+	}
+	cout << "[ + ] Среднее арифметическое: " << summ/kol_vo << endl;
+	return 0;
+}
